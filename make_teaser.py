@@ -1,7 +1,3 @@
-"""
-noisy | Noise2VST | ground truth for one FMD image.
-Writes figures/teaser.png 
-"""
 import os
 import random
 

@@ -1,5 +1,5 @@
 """
-Transform reuse experiments (Gap 2) for Noise2VST, on FMD (real noise) and Kodak (synthetic
+Transform reuse experiments for Noise2VST, on FMD (real noise) and Kodak (synthetic
 Poisson noise at two fixed levels, lambda = 10 and 40).
 
 Put this file next to run_eval.py (repo root); it uses the same dataset folders.

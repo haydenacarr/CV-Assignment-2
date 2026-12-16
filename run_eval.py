@@ -1,10 +1,3 @@
-"""
-Reproduce the Noise2VST results on Kodak (synthetic Poisson noise, Table 1) and FMD
-(real microscopy noise, Table 2) with the code in the Noise2VST repository.
-
-Each result is appended to results.csv as soon as it is computed, and anything already in
-results.csv is skipped, so after a crash just run the same command again.
-"""
 import argparse
 import csv
 import os
