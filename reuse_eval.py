@@ -1,23 +1,16 @@
 """
-Transform reuse experiments for Noise2VST, on FMD (real noise) and Kodak (synthetic
-Poisson noise at two fixed levels, lambda = 10 and 40).
+Transform reuse experiments
 
-Put this file next to run_eval.py (repo root); it uses the same dataset folders.
+Put this file next to run_eval.py
 
-    python reuse_eval.py             # run all experiments in order (resumes where it left off)
-    python reuse_eval.py --summary   # print averages, with the PSNR change vs per-image training
-
-Experiments (each test image is scored against its ground truth):
+Experiments:
   0  per-image training, original vs fixed knot range (the baseline for everything else)
   1  single-image transfer: learn on one image, apply unchanged to all test images
   2  shared transform: learn once on K = 1, 2, 5, 10 images (3 random selections each)
   3  warm start: start from the K = 10 shared transform, fine-tune T iterations per test image
   4  cross-setting: apply a source's shared transform to the other sources
 
-Test and training images never overlap:
-  FMD:   test = first 10 noisy shots of view 19 per set; training pool = first shot of views 1-18, 20
-  Kodak: test = kodim01, 03, ..., 23;                    training pool = kodim02, 04, ..., 24
-Results go to reuse_results.csv, learned transforms to transforms/ (reused, never retrained).
+Results go to reuse_results.csv, learned transforms to transforms/.
 """
 import argparse
 import copy
